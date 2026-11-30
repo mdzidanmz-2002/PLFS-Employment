@@ -44,6 +44,11 @@ Analysis of the Periodic Labour Force Survey (PLFS) 2025 unit-level data to meas
 ![LFPR by gender](charts/lfpr_by_gender.png)
 ![Unemployment rural vs urban](charts/ur_by_sector.png)
 
+## Implications
+- Unemployment is concentrated among young people and graduates, while older workers and people with little schooling show very low unemployment. This points to a gap between education and the jobs available, though this analysis cannot show why.
+- Women's labour force participation is far lower than men's in both India and West Bengal, so the unemployment rate alone understates how many women are outside paid work.
+- West Bengal has higher participation and lower unemployment than the national average, but the youth and graduate pattern is the same.
+
 ## Limitations
 - These are descriptive patterns and associations, not causal explanations.
 - Some West Bengal subgroups are small. For example, only 237 sampled people hold a diploma/certificate, so that group's estimates are not reported as findings. Very low rates for ages 60+ should be read as "very low" rather than exact.
